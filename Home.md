@@ -38,7 +38,9 @@ https://hackz-community.doorkeeper.jp/events/152011
 - 
 
 ## ページの概要(フロントエンド)
-
+- homeページ
+- 質疑応答ページ
+- 出力ページ
 
 # 開発環境
 - スタイル
