@@ -23,6 +23,7 @@ https://hackz-community.doorkeeper.jp/events/152011
 
 # メンバーの役割
 - 稲(INA)
+   - インフラ
 - 柊(SHU)
 - 永(EI)
 - 陽(YOU)
