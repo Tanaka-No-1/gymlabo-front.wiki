@@ -24,8 +24,14 @@ https://hackz-community.doorkeeper.jp/events/152011
    - GitHub CodeSpaces
 
 # 使用技術
-- サーバー
+- インフラ
    - Azure
+- フロント
+   - Next(SSRは使わないで... CSR or SSG)
+- サーバー
+   - 
+- AI
+   - Azure Cognitive Services Language Understanding(多分これ使う)
 
 # メンバーの役割
 - 稲(INA)
