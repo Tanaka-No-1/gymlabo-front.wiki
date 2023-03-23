@@ -9,8 +9,8 @@ https://hackz-community.doorkeeper.jp/events/152011
 
 # 開発環境
 - スタイル
-  - Agile
-    1スプリング2時間(2時間に1回進捗共有会議をしたい)
+  - Agile  
+    1スプリング2時間 (2時間に1回進捗共有会議をしたい)
 - 開発ツール
    - Git
    - GitHub
