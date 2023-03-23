@@ -1,5 +1,11 @@
 # GYMLABO ハッカソン
-テーマ：学
+- テーマ  
+「**学**」
+- 日程  
+2023-03-27（月）10:00 - 2023-03-28（火）17:00 JST
+- 場所  
+[GYMLABO](https://www.gymlabo.kyutech.jp/)：〒804-8550 北九州市戸畑区仙水町1番1号  
+（[アクセス in 九工大サイト](https://www.kyutech.ac.jp/information/map/tobata.html), [GoogleMap 九州工業大学 戸畑キャンパス](https://www.google.co.jp/maps/place/%E4%B9%9D%E5%B7%9E%E5%B7%A5%E6%A5%AD%E5%A4%A7%E5%AD%A6+%E6%88%B8%E7%95%91%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9/@33.8937158,130.8382647,17z/data=!4m10!1m2!2m1!1zODA0LTg1NTAg5YyX5Lmd5bee5biC5oi455WR5Yy65LuZ5rC055S6MeeVqjHlj7c!3m6!1s0x3543b880c54d9fbf:0x81a7235c1718eb15!8m2!3d33.8924451!4d130.8402662!15sCi84MDQtODU1MCDljJfkuZ3lt57luILmiLjnlZHljLrku5nmsLTnlLox55WqMeWPt1o6Ijg4MDQgODU1MCDljJfkuZ3lt54g5biCIOaIuOeVkSDljLog5LuZ5rC0IOeUuiAxIOeVqiAxIOWPt5IBEXB1YmxpY191bml2ZXJzaXR54AEA!16zL20vMDRoeTUy?hl=ja)）
 
 https://hackz-community.doorkeeper.jp/events/152011
 
