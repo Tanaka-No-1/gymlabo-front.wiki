@@ -18,6 +18,35 @@ https://hackz-community.doorkeeper.jp/events/152011
 
 ## アプリ使用の流れ
 
+```mermaid
+flowchart TB
+    ホームページ画面 --> 質問+回答画面
+    質問+回答画面 -->|繰り返し|質問+回答画面
+    質問+回答画面 -->|質疑応答完了時| 結果画面
+    結果画面-->ホームページ画面
+```
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor user as ユーザー
+    participant front as Webページ
+    participant back as サーバー側
+    participant ai as Chat GPT
+    user->>front: アクセス
+    loop 質疑応答
+        front->>user: 質問
+        user->>front: 回答
+        front->>back: 送信
+        back->>ai: API叩く
+        ai->>back: 回答
+        back->>front: 次の質問
+    end
+    back->>front: 結果YAML等
+    front->>user: 結果表示
+```
+
+
 1. ページにアクセス
 2. アプリからの質問
 3. AIへリクエスト→レスポンスを受け取る
