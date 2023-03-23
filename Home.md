@@ -29,14 +29,18 @@ https://hackz-community.doorkeeper.jp/events/152011
 - フロント
    - Next(SSRは使わないで... CSR or SSG)
 - サーバー
-   - 
+   - hogehoge
 - AI
    - Azure Cognitive Services Language Understanding(多分これ使う)
 
 # メンバーの役割
 - 稲(INA)
-   - インフラ
+   - PM,インフラ
 - 柊(SHU)
+   - フロント
 - 永(EI)
+   - フロント
 - 陽(YOU)
+   - フロント, サーバー
 - 隆(RYU)
+   - サーバー
