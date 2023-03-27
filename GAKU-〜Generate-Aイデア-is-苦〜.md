@@ -19,14 +19,6 @@ https://hackz-community.doorkeeper.jp/events/152011
 ## アプリ使用の流れ
 
 ```mermaid
-flowchart TB
-    ホームページ画面 --> 質問+回答画面
-    質問+回答画面 -->|繰り返し|質問+回答画面
-    質問+回答画面 -->|質疑応答完了時| 結果画面
-    結果画面-->ホームページ画面
-```
-
-```mermaid
 sequenceDiagram
     autonumber
     actor user as ユーザー
