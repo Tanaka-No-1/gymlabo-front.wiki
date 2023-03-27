@@ -4,7 +4,7 @@
 - 2-input:1-inputと、1-outputから選ばれた内容
 - 2-output:2-inputに対応するREADME
 
-# 細分化した入力
+# 入出力の形式
 ## 1-input
 ```
 私はAzure,AWS,GCP,React,Kotlin,PostgreSQLが使えます．
@@ -19,7 +19,7 @@
 ]
 ```
 
-## 2-output
+## 1-output
 ```
 [
   "リモートでつながろう：エンジニアのためのビデオチャットサイト。Reactを 使用してフロントエンドを構築。AWSを使用してバックエンドをデプロイ。",    
