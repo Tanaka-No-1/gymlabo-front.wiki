@@ -62,6 +62,7 @@ Azure,React,Kotlin,PostgreSQLの技術を用いて開発が進められるよう
 
 シーケンス図：
 
+```
 ```mermaid
 sequenceDiagram
     participant User
