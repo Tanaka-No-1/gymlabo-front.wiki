@@ -35,8 +35,6 @@ sequenceDiagram
     participant ai as Chat GPT
     user->>front: Topページアクセス
     user->>front: SelectページにRequest
-    front->>back: Skill一覧を要求
-    back->>front: 返却
     front->>user: 選択肢表示
     user->>front: 選択する
     front->>back: 選択結果を送信する
