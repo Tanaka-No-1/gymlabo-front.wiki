@@ -75,7 +75,6 @@ sequenceDiagram
     Firestore-->>GCP: 最新章を返す
     GCP-->>App: 最新章を返す
     App->>User: 最新章を表示
-```
 
 使用技術のインストール方法：
 
