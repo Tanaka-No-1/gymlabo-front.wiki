@@ -46,7 +46,7 @@ Azure,React,Kotlin,PostgreSQLの技術を用いて開発が進められるよう
 アプリの使い方
 ```
 
-## 2-output:2-inputに対応するREADME
+## 2-output
 ```
 アプリ名：MangaReader
 
