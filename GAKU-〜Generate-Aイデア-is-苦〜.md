@@ -77,8 +77,10 @@ sequenceDiagram
 
 ## ページの概要(フロントエンド)
 - homeページ
-- 質疑応答ページ
+- 選択ページ
+- (ロード中の表示)
 - 出力ページ
+- (提案モーダル)
 
 ## UIデザイン
 https://www.figma.com/file/Vi7ccqjFMnrogugLnpASyP/%E7%84%A1%E9%A1%8C?node-id=0%3A1&t=5ATHFLgZnYfCAHqj-1
