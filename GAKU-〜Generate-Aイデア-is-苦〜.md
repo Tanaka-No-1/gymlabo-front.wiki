@@ -33,17 +33,25 @@ sequenceDiagram
     participant front as Webページ
     participant back as サーバー側
     participant ai as Chat GPT
-    user->>front: アクセス
-    loop 質疑応答
-        front->>user: 質問
-        user->>front: 回答
-        front->>back: 送信
-        back->>ai: API叩く
-        ai->>back: 回答
-        back->>front: 次の質問
-    end
-    back->>front: 結果YAML等
-    front->>user: 結果表示
+    user->>front: Topページアクセス
+    user->>front: SelectページにRequest
+    front->>back: Skill一覧を要求
+    back->>front: 返却
+    front->>user: 選択肢表示
+    user->>front: 選択する
+    front->>back: 選択結果を送信する
+    front->>user: 生成中画面表示
+    back->>ai: アイデア候補一覧を要求
+    ai->>back: 返却
+    back->>front: 返却
+    front->>user: 一覧表示（結果画面）
+    user->>front: 一覧の中からアイデアを選択
+    front->>back: アイデアのREADME生成要求
+    front->>user: ローディング中
+    back->>ai: 生成要求
+    ai->>back: 返却
+    back->>front: 返却
+    front->>user: ローディング画面からREADMEモーダルを表示へ
 ```
 
 1. ページにアクセス
