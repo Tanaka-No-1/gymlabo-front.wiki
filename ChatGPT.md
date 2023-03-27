@@ -78,6 +78,7 @@ sequenceDiagram
     App->>User: 最新章を表示
 ```
 
+```
 使用技術のインストール方法：
 
 1. GCPのログイン方法
